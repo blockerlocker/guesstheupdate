@@ -1,4 +1,4 @@
-Made for Minecraft 26.3
+Made for Minecraft 26.4
 
 This data pack adds a game where you have to match 15 random items to one of 3 random game updates. To play, summon the game board, run the start command, and either use left or right click to grab and drop the items. Then hit interact with the Submit Button once every item has been sorted.
 

@@ -1,0 +1,9 @@
+{
+    "version": "latest-snapshot",
+    "data/update_registries": {
+        "combine_non_release_versions": true,
+        "item": ["storage"],
+        "updates_with_items": true
+    },
+    "data/random_array": {}
+}
